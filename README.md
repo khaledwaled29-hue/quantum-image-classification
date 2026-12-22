@@ -37,8 +37,8 @@ quantum-image-classification/
 ├── quantum_image_classification.py      # same notebook as a plain script (jupytext percent format)
 ├── data/mnist_10k.npz                   # 10,000 MNIST images (uint8) + labels, used by default
 ├── results/*.csv                        # every result table written by the notebook
-├── report/report.md                     # project report (add the PDF/DOCX export here too)
-├── presentation/                        # slides (add the PPTX/PDF export here)
+├── report/                              # project report (PDF + Markdown)
+├── presentation/                        # presentation slides (PPTX)
 ├── figures/                             # every plot from the notebook as PNG
 ├── requirements.txt                     # pinned dependencies
 └── README.md                            # this run guide
