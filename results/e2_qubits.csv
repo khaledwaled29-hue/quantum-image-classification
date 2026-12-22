@@ -1,0 +1,4 @@
+setting,params,PCA var.,train acc,test acc,test F1,final loss,LogReg test acc,time (s)
+4 qubits,12,0.4265,0.97,0.965,0.9662,0.4134,1.0,44.0
+6 qubits,18,0.5083,0.94,0.935,0.939,0.4342,1.0,59.3
+8 qubits,24,0.572,0.98,0.965,0.9662,0.3175,1.0,69.9

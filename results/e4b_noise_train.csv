@@ -1,0 +1,4 @@
+training,evaluated,test acc,final loss
+noiseless,noiseless,0.965,0.4134
+noiseless,noisy λ=1,0.96,
+noisy λ=1,noisy λ=1,0.945,0.5346

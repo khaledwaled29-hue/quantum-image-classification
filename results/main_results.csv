@@ -1,0 +1,4 @@
+model,train accuracy,accuracy,precision,recall,F1
+VQC (quantum),0.97,0.965,0.9346,1.0,0.9662
+Logistic regression,0.995,1.0,1.0,1.0,1.0
+SVM (RBF),0.995,1.0,1.0,1.0,1.0

@@ -1,0 +1,4 @@
+setting,PCA var.,SVM test acc,train acc,test acc,test F1,final loss,LogReg test acc,time (s)
+0 vs 1,0.4265,1.0,0.97,0.965,0.9662,0.4134,1.0,44.0
+4 vs 9,0.2863,0.75,0.63,0.67,0.6827,0.9658,0.695,45.2
+3 vs 8,0.268,0.87,0.83,0.85,0.8571,0.6546,0.865,44.3

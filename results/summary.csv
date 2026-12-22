@@ -1,0 +1,18 @@
+experiment,setting,test acc,LogReg test acc
+E1 depth,reps=1,0.96,1.0
+E1 depth,reps=2,0.965,1.0
+E1 depth,reps=3,0.96,1.0
+E1 depth,reps=4,0.985,1.0
+E2 qubits,4 qubits,0.965,1.0
+E2 qubits,6 qubits,0.935,1.0
+E2 qubits,8 qubits,0.965,1.0
+E3 encoding,angle (RY),0.965,1.0
+E3 encoding,ZZFeatureMap reps=2,0.735,1.0
+E4a noise,λ=0,0.955,
+E4a noise,λ=1,0.96,
+E4a noise,λ=2,0.945,
+E4a noise,λ=5,0.96,
+E4a noise,λ=10,0.775,
+E5 class pair,0 vs 1,0.965,1.0
+E5 class pair,4 vs 9,0.67,0.695
+E5 class pair,3 vs 8,0.85,0.865
