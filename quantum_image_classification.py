@@ -4,7 +4,8 @@
 #
 # **GitHub repository:** https://github.com/khaledwaled29-hue/quantum-image-classification
 #
-# **Student:** Aya Walid
+# **Student:** Khaled Waled  
+# **Student ID:** 221001603  
 # **Course:** Quantum Computing Algorithms
 # **Platform:** Python 3 · Jupyter · Qiskit · qiskit-machine-learning · scikit-learn
 #
