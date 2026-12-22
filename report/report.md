@@ -27,7 +27,7 @@ Objectives:
 
 | Concept | Role in this project |
 | --- | --- |
-| Qubit and superposition | Each feature x rotates one qubit to cos(x/2) |
+| Qubit and superposition | Each feature x rotates one qubit with an RY(x) gate into the superposition cos(x/2)\|0⟩ + sin(x/2)\|1⟩. |
 | Entanglement | CNOT gates in the ansatz correlate qubits so the model can combine features. |
 | Parameterised gates | Trainable RY(θ) angles are the model’s weights. |
 | Measurement | Each circuit is sampled 1,024 times; the bit-string probabilities are the model output. |
