@@ -34,7 +34,7 @@ claimed. Full tables are in `results/`, discussion in the notebook and in the re
 ```
 quantum-image-classification/
 ├── quantum_image_classification.ipynb   # main notebook, executed, with all outputs and plots
-├── quantum_image_classification.py      # same notebook as a plain script (jupytext percent format)
+├── quantum_image_classification.py      # same code as a plain Python script (no notebook needed)
 ├── data/mnist_10k.npz                   # 10,000 MNIST images (uint8) + labels, used by default
 ├── results/*.csv                        # every result table written by the notebook
 ├── report/                              # project report (PDF + Markdown)
@@ -66,7 +66,13 @@ jupyter notebook quantum_image_classification.ipynb
 
 Then **Kernel → Restart & Run All**. Run from the repository root so the relative paths `data/` and `results/` resolve.
 
-To execute headless:
+Or run the plain script (plots are saved to `figures_script/`):
+
+```bash
+python quantum_image_classification.py
+```
+
+To execute the notebook headless:
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=1800 quantum_image_classification.ipynb
